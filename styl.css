@@ -1,0 +1,588 @@
+[31.07.2026 7:40] Venom: *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 100px;
+}
+
+.logo{
+    color:blue;
+    font-size:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    margin-left:30px;
+    font-weight:bold;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    margin-top:60px;
+}
+
+.text h1{
+    font-size:70px;
+    color:black;
+}
+
+.text h2{
+    color:blue;
+    margin-top:15px;
+    margin-bottom:30px;
+}
+
+button{
+    background:blue;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkblue;
+}
+
+.icons{
+    margin-top:40px;
+}
+
+.icons a{
+    text-decoration:none;
+    background:blue;
+    color:white;
+    padding:10px 15px;
+    border-radius:50px;
+    margin-right:10px;
+}
+
+.image img{
+    width:380px;
+    height:500px;
+    border-radius:40px;
+    
+}
+.image img{
+    width:380px;
+    height:500px;
+}
+.skills{
+    width:100%;
+    height:530px;
+    background-color: white;
+    text-align:center;
+    padding-top:70px;
+}
+
+.skills h1{
+    font-size:55px;
+    color:black;
+    margin-bottom:60px;
+    font-family:"Times New Roman";
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:210px;
+    height:235px;
+    background:royalblue;
+    color:white;
+    border-radius:20px;
+    padding:25px;
+}
+
+.card i{
+    font-size:45px;
+    margin-top:5px;
+}
+
+.card h2{
+    margin-top:30px;
+    margin-bottom:25px;
+    font-size:30px;
+    font-family:"Times New Roman";
+}
+
+.card p{
+    font-size:16px;
+    line-height:35px;
+}
+.experience{
+
+    width:100%;
+    background:white;
+    padding-top:70px;
+    padding-bottom:70px;
+
+}
+
+.experience h1{
+
+    text-align:center;
+    font-size:55px;
+    font-family:"Times New Roman";
+    margin-bottom:40px;
+
+}
+
+.experience hr{
+
+    width:50%;
+    margin:auto;
+    border:1px solid royalblue;
+    margin-bottom:60px;
+
+}
+
+.row{
+
+    width:65%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:80px;
+
+}
+
+.left{
+
+    width:35%;
+
+}
+
+.left h2{
+
+    font-size:35px;
+    font-family:"Times New Roman";
+    margin-bottom:25px;
+
+}
+
+.left p{
+
+    font-size:22px;
+
+}
+
+.right{
+
+    width:55%;
+
+}
+
+.right h3{
+
+    font-size:30px;
+    font-family:"Times New Roman";
+    margin-bottom:25px;
+
+}
+
+.right p{
+
+    font-size:20px;
+    line-height:40px;
+    margin-bottom:25px;
+
+}
+
+.right h4{
+
+    color:royalblue;
+    font-size:22px;
+
+}
+.numbers{
+
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding-top:80px;
+    padding-bottom:80px;
+    background:white;
+
+}
+
+.left-text{
+
+    width:40%;
+
+}
+
+.left-text h1{
+
+    font-size:55px;
+    font-family:"Times New Roman";
+    margin-bottom:30px;
+
+}
+
+.left-text p{
+
+    font-size:20px;
+    line-height:45px;
+    margin-bottom:40px;
+
+}
+
+.left-text button{
+
+    width:200px;
+    height:60px;
+    background:royalblue;
+    color:white;
+    border:none;
+    border-radius:35px;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+.right-text{
+
+    width:35%;
+    display:grid;
+    grid-template-columns:auto auto;
+    gap:70px;
+
+}
+
+.box h2{
+
+    color:royalblue;
+    font-size:70px;
+    margin-bottom:15px;
+    font-family:"Times New Roman";
+
+}
+
+.box p{
+
+    font-size:22px;
+
+}
+.education{
+
+    width:100%;
+    background:white;
+    padding-top:70px;
+    padding-bottom:70px;
+
+}
+
+.education h1{
+
+    text-align:center;
+    font-size:55px;
+    font-family:"Times New Roman";
+    margin-bottom:40px;
+
+}
+
+.education hr{
+
+    width:50%;
+    margin:auto;
+    border:1px solid royalblue;
+    margin-bottom:60px;
+
+}
+
+.edu-row{
+
+    width:80%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:70px;
+
+}
+
+.edu-left{
+
+    width:30%;
+
+}
+
+.edu-left h2{
+
+    font-size:32px;
+    font-family:"Times New Roman";
+    margin-bottom:20px;
+
+}
+
+.edu-left p{
+
+    font-size:20px;
+
+}
+
+.edu-right{
+[31.07.2026 7:40] Venom: width:60%;
+
+}
+
+.edu-right h3{
+
+    font-size:24px;
+    font-family:"Times New Roman";
+    margin-bottom:20px;
+
+}
+
+.edu-right p{
+
+    font-size:18px;
+    line-height:35px;
+    margin-bottom:20px;
+
+}
+
+.edu-right h4{
+
+    color:royalblue;
+    font-size:20px;
+
+}
+.education{
+
+    width:100%;
+    background:white;
+    padding-top:70px;
+    padding-bottom:70px;
+
+}
+
+.education h1{
+
+    text-align:center;
+    font-size:55px;
+    font-family:"Times New Roman";
+    margin-bottom:40px;
+
+}
+
+.education hr{
+
+    width:50%;
+    margin:auto;
+    border:1px solid royalblue;
+    margin-bottom:60px;
+
+}
+
+.edu-row{
+
+    width:80%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:70px;
+
+}
+
+.edu-left{
+
+    width:30%;
+
+}
+
+.edu-left h2{
+
+    font-size:32px;
+    font-family:"Times New Roman";
+    margin-bottom:20px;
+
+}
+
+.edu-left p{
+
+    font-size:20px;
+
+}
+
+.edu-right{
+
+    width:60%;
+
+}
+
+.edu-right h3{
+
+    font-size:24px;
+    font-family:"Times New Roman";
+    margin-bottom:20px;
+
+}
+
+.edu-right p{
+
+    font-size:18px;
+    line-height:35px;
+    margin-bottom:20px;
+
+}
+
+.edu-right h4{
+
+    color:royalblue;
+    font-size:20px;
+
+}
+.contact{
+
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding-top:60px;
+    padding-bottom:60px;
+
+}
+
+.contact-left{
+
+    width:420px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+
+}
+
+.contact-left p{
+
+    font-size:20px;
+    margin-bottom:20px;
+
+}
+
+.contact-left h1{
+
+    font-size:55px;
+    font-family:"Times New Roman";
+    margin-bottom:30px;
+
+}
+
+.contact-left hr{
+
+    margin-top:30px;
+    margin-bottom:30px;
+
+}
+
+.contact-left h3{
+
+    font-size:25px;
+    margin-bottom:15px;
+
+}
+
+.contact-left h2{
+
+    color:royalblue;
+    font-size:32px;
+    font-weight:normal;
+
+}
+
+.contact-right img{
+
+    width:420px;
+    height:520px;
+    border-radius:25px;
+    object-fit:cover;
+
+}
+.message{
+
+    width:100%;
+    background:white;
+    padding-top:70px;
+    padding-bottom:70px;
+
+}
+
+.form{
+
+    width:600px;
+    margin:auto;
+
+}
+
+.form h1{
+
+    font-size:60px;
+    font-family:"Times New Roman";
+    margin-bottom:30px;
+
+}
+
+.form label{
+
+    font-size:22px;
+
+}
+
+.form input{
+
+    width:100%;
+    height:50px;
+    border:none;
+    border-bottom:2px solid gray;
+    font-size:18px;
+    margin-top:10px;
+    margin-bottom:20px;
+
+}
+
+.form input:focus{
+
+    outline:none;
+
+}
+
+.form button{
+
+    width:100%;
+    height:60px;
+    background:royalblue;
+    color:white;
+    border:none;
+    border-radius:35px;
+    font-size:20px;
+    cursor:pointer;
+
+}
+
+.form p{
+
+    margin-top:40px;
+    font-size:20px;
+
+}
